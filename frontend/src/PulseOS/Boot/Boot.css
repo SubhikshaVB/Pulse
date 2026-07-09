@@ -1,0 +1,105 @@
+.boot{
+
+height:100vh;
+
+background:#05060a;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+}
+
+.terminal{
+
+width:900px;
+
+max-width:90%;
+
+background:#11141c;
+
+padding:45px;
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 0 60px rgba(0,0,0,.45);
+
+}
+
+.terminal h1{
+
+color:#5bc0ff;
+
+margin-bottom:30px;
+
+font-size:38px;
+
+letter-spacing:2px;
+
+}
+
+.terminal p{
+
+font-family:Consolas;
+
+color:#7dffa4;
+
+font-size:18px;
+
+margin:14px 0;
+
+animation:fade .5s;
+
+}
+
+.cursor{
+
+margin-top:15px;
+
+width:14px;
+
+height:26px;
+
+background:#7dffa4;
+
+animation:blink .7s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:0;
+
+}
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(15px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}

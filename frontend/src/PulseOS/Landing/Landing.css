@@ -1,0 +1,147 @@
+.landing{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+
+radial-gradient(circle at top,#1d2745,#05060a);
+
+overflow:hidden;
+
+}
+
+.glass{
+
+width:520px;
+
+padding:60px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(35px);
+
+border:1px solid rgba(255,255,255,.08);
+
+text-align:center;
+
+box-shadow:
+
+0 0 70px rgba(0,0,0,.45);
+
+animation:appear .8s;
+
+}
+
+.glass h1{
+
+font-size:60px;
+
+color:#67c9ff;
+
+margin:0;
+
+letter-spacing:8px;
+
+}
+
+.glass h2{
+
+margin-top:15px;
+
+font-weight:400;
+
+color:white;
+
+}
+
+.glass p{
+
+margin:35px 0;
+
+color:#b8b8b8;
+
+line-height:1.7;
+
+}
+
+.glass input{
+
+width:100%;
+
+padding:18px;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+background:#111827;
+
+color:white;
+
+font-size:18px;
+
+box-sizing:border-box;
+
+}
+
+.glass button{
+
+margin-top:25px;
+
+width:100%;
+
+padding:18px;
+
+border:none;
+
+border-radius:15px;
+
+background:#4ec6ff;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.glass button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 15px 40px rgba(78,198,255,.35);
+
+}
+
+@keyframes appear{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}

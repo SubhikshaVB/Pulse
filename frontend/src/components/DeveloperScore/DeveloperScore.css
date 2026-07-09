@@ -1,0 +1,37 @@
+.score-card{
+
+margin-top:40px;
+
+padding:30px;
+
+background:#111a2f;
+
+border-radius:18px;
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.score-card h2{
+
+font-size:18px;
+
+color:#8fb6ff;
+
+}
+
+.score-card h1{
+
+font-size:64px;
+
+margin:10px 0;
+
+font-weight:700;
+
+}
+
+.score-card p{
+
+color:#9ba8c6;
+
+}

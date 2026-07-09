@@ -1,0 +1,127 @@
+.window{
+
+position:absolute;
+
+left:50%;
+
+top:50%;
+
+transform:translate(-50%,-50%);
+
+width:900px;
+
+height:560px;
+
+background:rgba(15,24,40,.96);
+
+border-radius:18px;
+
+overflow:hidden;
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 20px 80px rgba(0,0,0,.55),
+
+0 0 30px rgba(74,175,255,.18);
+
+animation:windowOpen .28s ease;
+
+backdrop-filter:blur(20px);
+
+z-index:100;
+
+}
+
+.windowHeader{
+
+height:54px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 22px;
+
+background:#13213a;
+
+font-weight:600;
+
+color:white;
+
+}
+
+.windowHeader button{
+
+width:34px;
+
+height:34px;
+
+border:none;
+
+border-radius:8px;
+
+background:#ff5d5d;
+
+color:white;
+
+cursor:pointer;
+
+transition:.2s;
+
+}
+
+.windowHeader button:hover{
+
+transform:scale(1.08);
+
+}
+
+.windowBody{
+
+height:calc(100% - 54px);
+
+padding:30px;
+
+overflow:auto;
+
+color:white;
+
+}
+
+.windowBody::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+.windowBody::-webkit-scrollbar-thumb{
+
+background:#4aaeff;
+
+border-radius:10px;
+
+}
+
+@keyframes windowOpen{
+
+0%{
+
+opacity:0;
+
+transform:translate(-50%,-44%) scale(.88);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translate(-50%,-50%) scale(1);
+
+}
+
+}

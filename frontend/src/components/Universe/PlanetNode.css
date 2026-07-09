@@ -1,0 +1,99 @@
+.planet-node{
+
+position:absolute;
+
+transform:translate(-50%,-50%);
+
+cursor:pointer;
+
+text-align:center;
+
+z-index:30;
+
+transition:.4s;
+
+animation:planetFloat 5s ease-in-out infinite;
+
+}
+
+.planet-core{
+
+width:95px;
+
+height:95px;
+
+border-radius:50%;
+
+background:var(--planet);
+
+box-shadow:
+
+0 0 25px var(--planet),
+
+0 0 60px var(--planet),
+
+0 0 120px var(--planet);
+
+transition:.4s;
+
+}
+
+.planet-node:hover{
+
+transform:translate(-50%,-50%) scale(1.18);
+
+}
+
+.planet-node:hover .planet-core{
+
+box-shadow:
+
+0 0 45px var(--planet),
+
+0 0 110px var(--planet),
+
+0 0 220px var(--planet);
+
+}
+
+.planet-node h3{
+
+margin-top:15px;
+
+color:white;
+
+font-size:20px;
+
+}
+
+.planet-node p{
+
+color:#bbb;
+
+font-size:13px;
+
+margin-top:4px;
+
+}
+
+@keyframes planetFloat{
+
+0%{
+
+transform:translate(-50%,-50%) translateY(0px);
+
+}
+
+50%{
+
+transform:translate(-50%,-50%) translateY(-12px);
+
+}
+
+100%{
+
+transform:translate(-50%,-50%) translateY(0px);
+
+}
+
+}

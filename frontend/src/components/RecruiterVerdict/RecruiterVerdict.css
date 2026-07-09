@@ -1,0 +1,25 @@
+.verdict{
+
+margin-top:35px;
+
+padding:30px;
+
+border-radius:18px;
+
+background:linear-gradient(135deg,#13213c,#182d53);
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.verdict p{
+
+margin-top:15px;
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#d9e5ff;
+
+}

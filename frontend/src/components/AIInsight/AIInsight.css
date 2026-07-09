@@ -1,0 +1,39 @@
+.insight-card{
+
+margin-top:35px;
+
+padding:30px;
+
+background:#111a2f;
+
+border-radius:18px;
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.insight-card h2{
+
+margin-bottom:18px;
+
+font-size:22px;
+
+}
+
+.insight{
+
+padding:14px 0;
+
+border-bottom:1px solid rgba(255,255,255,.05);
+
+color:#cfd8ec;
+
+line-height:1.6;
+
+}
+
+.insight:last-child{
+
+border:none;
+
+}

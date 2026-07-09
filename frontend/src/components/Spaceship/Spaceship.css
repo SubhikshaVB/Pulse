@@ -1,0 +1,33 @@
+.ship{
+
+position:absolute;
+
+left:50%;
+
+top:50%;
+
+font-size:34px;
+
+transform-origin:-180px center;
+
+animation:orbitShip 12s linear infinite;
+
+filter:drop-shadow(0 0 15px cyan);
+
+}
+
+@keyframes orbitShip{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}

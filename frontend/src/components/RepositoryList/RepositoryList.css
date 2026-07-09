@@ -1,0 +1,61 @@
+.repo-card{
+
+margin-top:35px;
+
+padding:30px;
+
+background:#111a2f;
+
+border-radius:18px;
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.repo{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:20px 0;
+
+border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.repo:last-child{
+
+border:none;
+
+}
+
+.repo h3{
+
+margin:0;
+
+font-size:18px;
+
+}
+
+.repo p{
+
+margin-top:6px;
+
+color:#9ca6c4;
+
+font-size:14px;
+
+}
+
+.repo-right{
+
+font-size:18px;
+
+font-weight:600;
+
+color:#5fa8ff;
+
+}

@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000";
+const API = "https://pulse-5myc.onrender.com";
 
 export async function getGithubProfile(username) {
 
